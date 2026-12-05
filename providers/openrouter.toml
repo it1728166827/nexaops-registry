@@ -1487,3 +1487,13 @@ max_output_tokens = 235929
 input_cost_per_m = 0.0
 output_cost_per_m = 0.0
 supports_streaming = true
+
+[[models]]
+id = "openrouter/stealth/tinsel-alpha"
+display_name = "Tinsel Alpha (OpenRouter)"
+tier = "fast"
+context_window = 1048576
+max_output_tokens = 943718
+input_cost_per_m = 0.0
+output_cost_per_m = 0.0
+supports_streaming = true
