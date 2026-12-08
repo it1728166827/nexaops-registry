@@ -1497,3 +1497,33 @@ max_output_tokens = 943718
 input_cost_per_m = 0.0
 output_cost_per_m = 0.0
 supports_streaming = true
+
+[[models]]
+id = "openrouter/amazon/ergo-1.0:tee"
+display_name = "Amazon Ergo (TEE) (OpenRouter)"
+tier = "smart"
+context_window = 1048576
+max_output_tokens = 131072
+input_cost_per_m = 0.765
+output_cost_per_m = 2.385
+supports_streaming = true
+
+[[models]]
+id = "openrouter/meta/muse-ember-1.1:free"
+display_name = "Meta: Muse Ember 1.1 (free) (OpenRouter)"
+tier = "fast"
+context_window = 1048576
+max_output_tokens = 943718
+input_cost_per_m = 0.0
+output_cost_per_m = 0.0
+supports_streaming = true
+
+[[models]]
+id = "openrouter/thinkingmachines/inkling-2-mini:tee"
+display_name = "Thinking Machines: Inkling 2 Mini (TEE) (OpenRouter)"
+tier = "fast"
+context_window = 262144
+max_output_tokens = 65536
+input_cost_per_m = 0.0241
+output_cost_per_m = 0.0965
+supports_streaming = true
