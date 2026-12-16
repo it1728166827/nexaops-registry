@@ -1527,3 +1527,23 @@ max_output_tokens = 65536
 input_cost_per_m = 0.0241
 output_cost_per_m = 0.0965
 supports_streaming = true
+
+[[models]]
+id = "openrouter/juice/juice-1"
+display_name = "MagicPath: Juice 1 (OpenRouter)"
+tier = "frontier"
+context_window = 32000
+max_output_tokens = 28800
+input_cost_per_m = 4.0
+output_cost_per_m = 22.0
+supports_streaming = true
+
+[[models]]
+id = "openrouter/scaledown/toolcall-fast:free"
+display_name = "ScaleDown: Toolcall Fast (free) (OpenRouter)"
+tier = "fast"
+context_window = 100000
+max_output_tokens = 90000
+input_cost_per_m = 0.0
+output_cost_per_m = 0.0
+supports_streaming = true
