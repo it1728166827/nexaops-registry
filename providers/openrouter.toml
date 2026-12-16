@@ -1547,3 +1547,13 @@ max_output_tokens = 90000
 input_cost_per_m = 0.0
 output_cost_per_m = 0.0
 supports_streaming = true
+
+[[models]]
+id = "openrouter/meta/muse-ember-1.1"
+display_name = "Meta: Muse Ember 1.1 (OpenRouter)"
+tier = "fast"
+context_window = 1048576
+max_output_tokens = 943718
+input_cost_per_m = 0.07
+output_cost_per_m = 0.35
+supports_streaming = true
