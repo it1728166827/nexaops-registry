@@ -1557,3 +1557,53 @@ max_output_tokens = 943718
 input_cost_per_m = 0.07
 output_cost_per_m = 0.35
 supports_streaming = true
+
+[[models]]
+id = "openrouter/amazon/ergo-1.0:batch"
+display_name = "Amazon Ergo (batch) (OpenRouter)"
+tier = "smart"
+context_window = 1048576
+max_output_tokens = 131072
+input_cost_per_m = 0.5
+output_cost_per_m = 1.5
+supports_streaming = true
+
+[[models]]
+id = "openrouter/meta/muse-glimmer-1.5"
+display_name = "Meta: Muse Glimmer 1.5 (OpenRouter)"
+tier = "fast"
+context_window = 1048576
+max_output_tokens = 943718
+input_cost_per_m = 0.3
+output_cost_per_m = 1.2
+supports_streaming = true
+
+[[models]]
+id = "openrouter/nex-agi/nex-ic"
+display_name = "Nex AGI: Nex-IC (OpenRouter)"
+tier = "smart"
+context_window = 262144
+max_output_tokens = 235929
+input_cost_per_m = 0.6
+output_cost_per_m = 2.4
+supports_streaming = true
+
+[[models]]
+id = "openrouter/prime-intellect/intellect-4"
+display_name = "Prime Intellect: INTELLECT-4 (OpenRouter)"
+tier = "fast"
+context_window = 1048576
+max_output_tokens = 131072
+input_cost_per_m = 0.1
+output_cost_per_m = 0.4
+supports_streaming = true
+
+[[models]]
+id = "openrouter/prime-intellect/intellect-4:free"
+display_name = "Prime Intellect: INTELLECT-4 (free) (OpenRouter)"
+tier = "fast"
+context_window = 1048576
+max_output_tokens = 131072
+input_cost_per_m = 0.0
+output_cost_per_m = 0.0
+supports_streaming = true
