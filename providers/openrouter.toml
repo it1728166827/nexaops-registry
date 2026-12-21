@@ -1607,3 +1607,13 @@ max_output_tokens = 131072
 input_cost_per_m = 0.0
 output_cost_per_m = 0.0
 supports_streaming = true
+
+[[models]]
+id = "openrouter/thinkingmachines/inkling-2-small:tee"
+display_name = "Thinking Machines: Inkling 2 Small (TEE) (OpenRouter)"
+tier = "fast"
+context_window = 524288
+max_output_tokens = 471859
+input_cost_per_m = 0.3
+output_cost_per_m = 1.0
+supports_streaming = true
