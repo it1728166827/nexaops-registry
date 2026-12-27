@@ -1637,3 +1637,13 @@ max_output_tokens = 90000
 input_cost_per_m = 0.04
 output_cost_per_m = 0.0
 supports_streaming = true
+
+[[models]]
+id = "openrouter/meta/muse-glimmer-1.5:tee"
+display_name = "Meta: Muse Glimmer 1.5 (TEE) (OpenRouter)"
+tier = "fast"
+context_window = 1048576
+max_output_tokens = 65536
+input_cost_per_m = 0.3
+output_cost_per_m = 1.2
+supports_streaming = true
